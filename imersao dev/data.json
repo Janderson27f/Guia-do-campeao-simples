@@ -1,0 +1,156 @@
+[
+{
+    "nome": "Yasuo", 
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Yasuo.png",
+    "tipo": "AD",
+    "dificuldade": "dificil", 
+    "dica": "Espere ele gastar o Q3 para poder ir pra cima, sempre lutar longe da wave para diminuir a mobilidade dele",
+    "runas": "Chuva de laminas",
+    "itens": "Perdição de Litch",
+    "speels": " Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/yasuo/build/middle"
+},
+{
+    "nome": "Kassadin",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Kassadin.png",
+    "tipo": "AP",
+    "dificuldade": "dificil",
+    "dica": "É uma lane de farm, ele tem um Q que anula sua troca. Espere ele gastar para poder trocar. Após o nível 6 a lane fica mais difícil pois ele ganha muita mobilidade. [9]",
+    "runas": "Chuva de Laminas",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Teleporte",
+    "link": "https://www.deeplol.gg/champions/kassadin/build/middle"
+},
+{
+    "nome": "Sylas",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Sylas.png",
+    "tipo": "AP",
+    "dificuldade": "media",
+    "dica": "É uma lane de trocação, ele vai querer usar o E pra cima de você, tente desviar e puni-lo, cuidado com a cura dele no W. [3]",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/sylas/build/middle"
+},
+{
+    "nome": "Akali",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Akali.png",
+    "tipo": "AP",
+    "dificuldade": "media",
+    "dica": "Lane de poke, ela vai tentar te pokear com o Q, desvie e tente trocar quando ela estiver sem energia, cuidado com o W dela que a deixa invisível. [8]",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/akali/build/middle"
+},
+{
+    "nome": "Katarina",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Katarina.png",
+    "tipo": "AP",
+    "dificuldade": "facil",
+    "dica": "Lane fácil, você tem mais dano que ela no começo do jogo, tente trocar com ela sempre que possível, guarde seu W para quando ela ultar. [12, 15]",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/katarina/build/middle"
+},
+{
+    "nome": "Zed",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Zed.png",
+    "tipo": "AD",
+    "dificuldade": "dificil",
+    "dica": "Guarde seu R para quando ele ultar em você. Tente pokear com o Q e evite trocas longas. Comprar uma Armaguarda da Caçadora cedo ajuda muito.",
+    "runas": "Eletrocutar",
+    "itens": "Ampulheta de Zhonya",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/zed/build/middle"
+},
+{
+    "nome": "LeBlanc",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Leblanc.png",
+    "tipo": "AP",
+    "dificuldade": "dificil",
+    "dica": "É uma lane muito difícil. Ela tem muito burst e mobilidade. Jogue recuado, farme com o Q e espere a ajuda do seu jungler. Tente prever o retorno do W dela para acertar seu W.",
+    "runas": "Primeiro Ataque",
+    "itens": "Força da Natureza",
+    "speels": "Flash e Teleporte",
+    "link": "https://www.deeplol.gg/champions/leblanc/build/middle"
+},
+{
+    "nome": "Veigar",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Veigar.png",
+    "tipo": "AP",
+    "dificuldade": "facil",
+    "dica": "Lane fácil. Ele é muito frágil e não tem mobilidade. Desvie do E dele e você ganha a troca facilmente. Pressione-o desde o início para que ele não consiga escalar.",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/veigar/build/middle"
+},
+{
+    "nome": "Fizz",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Fizz.png",
+    "tipo": "AP",
+    "dificuldade": "media",
+    "dica": "Matchup de habilidade. Tente fazer com que ele use o E (pulo) de forma defensiva. Se ele gastar o pulo, você tem uma grande janela para ganhar a troca. Cuidado com o nível 6 dele.",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/fizz/build/middle"
+},
+{
+    "nome": "Ahri",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Ahri.png",
+    "tipo": "AP",
+    "dificuldade": "media",
+    "dica": "A mobilidade dela com a ult pode ser um problema. Tente trocar quando o E (Charme) dela estiver em cooldown. Guarde seu R para desviar do burst dela ou para segui-la quando ela ultar.",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/ahri/build/middle"
+},
+{
+    "nome": "Syndra",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Syndra.png",
+    "tipo": "AP",
+    "dificuldade": "dificil",
+    "dica": "Syndra tem um forte controle de lane e poke. Jogue para desviar das esferas dela e use seu E para evitar o stun. Uma troca all-in só é segura se ela errar o E. Sua ult é a chave para sobreviver ao burst dela.",
+    "runas": "Primeiro Ataque",
+    "itens": "Véu da Banshee",
+    "speels": "Flash e Teleporte",
+    "link": "https://www.deeplol.gg/champions/syndra/build/middle"
+},
+{
+    "nome": "Talon",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Talon.png",
+    "tipo": "AD",
+    "dificuldade": "media",
+    "dica": "Talon tem um burst muito forte nos níveis iniciais. Respeite o all-in dele no nível 2. Comprar uma Armaguarda da Caçadora cedo é essencial. Use seu W para pará-lo quando ele ultar.",
+    "runas": "Eletrocutar",
+    "itens": "Ampulheta de Zhonya",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/talon/build/middle"
+},
+{
+    "nome": "Viktor",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Viktor.png",
+    "tipo": "AP",
+    "dificuldade": "media",
+    "dica": "Viktor quer pokear e escalar. Tente trocas curtas para desviar do seu E. Após o primeiro aprimoramento, o dano dele aumenta muito. Use sua mobilidade para chegar nele e forçar trocas.",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/viktor/build/middle"
+},
+{
+    "nome": "Yone",
+    "imagem": "https://ddragon.leagueoflegends.com/cdn/14.10.1/img/champion/Yone.png",
+    "tipo": "AD",
+    "dificuldade": "media",
+    "dica": "Similar ao Yasuo, mas com mais potencial de all-in. Tente prever o retorno do E dele para acertar seu combo completo. Guarde seu R para quando ele ultar ou para escapar do E dele.",
+    "runas": "Eletrocutar",
+    "itens": "Perdição de Litch",
+    "speels": "Flash e Incendiar",
+    "link": "https://www.deeplol.gg/champions/yone/build/middle"
+}
+]
